@@ -214,7 +214,6 @@
     "minipass": "^7.1.3",
     "mongodb": "^7.9.1",
     "mongodb-connection-string-url": "^7.0.3",
-    "mongodb-memory-server": "^12.0.0",
     "mongodb-memory-server-core": "^12.0.0",
     "mongoose": "^9.13.4",
     "mpath": "^0.9.0",
@@ -333,10 +332,10 @@
     "jest": "^30.5.2"
   },
   "scripts": {
-  "start": "node src/server.js",
-  "dev": "nodemon src/server.js",
-  "test": "jest --runInBand --coverage"
-},
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "jest --runInBand --coverage"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
